@@ -1,0 +1,86 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    font-size: 1em;
+    background-image:url(../img/Gradient.jpg);
+    background-repeat: repeat;
+}
+
+nav ul li a {
+    text-decoration: none;
+    margin: 0 15px;
+    color: purple;
+    line-height: 1.6;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+#wrapper {
+    width: 1000px;
+    border: 1px solid black;
+    text-align: center;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: aqua;
+}
+
+#wrapper2 {
+    width: 1000px;
+    border: 1px solid black;
+    text-align: center;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: aqua;
+    border-radius: 15%;
+}
+
+h1 {
+    font-size: 1.5em;
+    letter-spacing: .4em;
+    font-style: italic;
+}
+
+h2 {
+    font-size: 1.2em;
+    letter-spacing: .4em;
+    font-style: italic;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+a:active {
+    color: orange;
+    text-decoration: none;
+}
+
+.float-left {
+    float: left;
+    margin: 10px;
+    clear: both;
+    border:  3px outset black;
+}
+
+.float-right {
+    float: right;
+    clear: both;
+    border: 3px outset black;
+    margin: 10px;
+}
+
+.text {
+    clear: left;
+}
+
+.text2{
+    clear: right;
+}
+#footer {
+    clear: both;
+}
